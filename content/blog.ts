@@ -2,6 +2,7 @@ import { archivistArt } from "@/content/archivist-art";
 import { gameArt } from "@/content/game-art";
 
 export type BlogSlug =
+  | "archivist-vi-refactoring-and-refinement"
   | "site-security-ii"
   | "azhora-iv"
   | "archivist-v-updating-the-corpus"
@@ -99,6 +100,7 @@ export const blogSeries: Record<BlogSeriesSlug, BlogSeries> = {
 };
 
 export const blogOrder: BlogSlug[] = [
+  "archivist-vi-refactoring-and-refinement",
   "site-security-ii",
   "azhora-iv",
   "archivist-v-updating-the-corpus",
@@ -131,6 +133,16 @@ export const blogOrder: BlogSlug[] = [
 ];
 
 export const blogPosts = {
+  "archivist-vi-refactoring-and-refinement": {
+    slug: "archivist-vi-refactoring-and-refinement",
+    title: "Archivist VI: Refactoring and Refinement",
+    href: "/cromblog/archivist-vi-refactoring-and-refinement",
+    status: "published",
+    date: "December 12, 2026",
+    readTime: "3 min read",
+    summary:
+      "Making Archivist’s code easier to understand, teaching it the book’s structure, and refining its reliability while keeping its scope manageable."
+  },
   "site-security-ii": {
     slug: "site-security-ii",
     title: "Securing CromBlog II: Upgrading Next.js",
