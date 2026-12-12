@@ -15,6 +15,7 @@ const hidden = isDraftPost(post) && !canPreviewDrafts();
 
 export function generateMetadata(): Metadata {
   if (hidden) notFound();
+  const image = post.image;
   return {
     title: isDraftPost(post) ? `${post.title} (draft)` : post.title,
     description: post.summary,
@@ -24,12 +25,14 @@ export function generateMetadata(): Metadata {
       type: "article",
       title: post.title,
       description: post.summary,
-      publishedTime: isDraftPost(post) ? undefined : new Date(post.date).toISOString()
+      publishedTime: isDraftPost(post) ? undefined : new Date(post.date).toISOString(),
+      images: image ? [{ url: image.src, width: image.width, height: image.height, alt: image.alt }] : undefined
     },
     twitter: {
-      card: "summary",
+      card: image ? "summary_large_image" : "summary",
       title: post.title,
-      description: post.summary
+      description: post.summary,
+      images: image ? [image.src] : undefined
     }
   };
 }

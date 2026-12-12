@@ -141,7 +141,14 @@ export const blogPosts = {
     date: "December 12, 2026",
     readTime: "3 min read",
     summary:
-      "Making Archivist’s code easier to understand, teaching it the book’s structure, and refining its reliability while keeping its scope manageable."
+      "Making Archivist’s code easier to understand, teaching it the book’s structure, and refining its reliability while keeping its scope manageable.",
+    image: {
+      src: "/cromblog/archivist-vi-refactoring-and-refinement/thumbnail-v1.webp",
+      alt: "Pencil-and-ink illustration of a large history manuscript connected by a green ribbon to six organized, tabbed volumes, with a contents outline and brass magnifying glass on a wooden desk.",
+      width: 1672,
+      height: 941,
+      unoptimized: true
+    }
   },
   "site-security-ii": {
     slug: "site-security-ii",

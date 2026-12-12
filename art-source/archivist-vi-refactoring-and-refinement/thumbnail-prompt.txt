@@ -1,0 +1,12 @@
+Archivist VI thumbnail — version 1
+Generated December 12, 2026 with the built-in image_gen tool.
+Website asset: public/cromblog/archivist-vi-refactoring-and-refinement/thumbnail-v1.webp
+Export: WebP, quality 88, original dimensions preserved.
+
+Use case: illustration-story
+Asset type: Wide 16:9 editorial blog thumbnail for 'Archivist VI: Refactoring and Refinement'.
+Primary request: An elegant visual metaphor for reorganizing a history chatbot's large codebase into smaller understandable modules, and giving it a clear outline of a book. Create an original illustration in the visual language of an antique illustrated archive.
+Scene and subject: On a warm wooden reading desk, a single substantial open manuscript at the left leads visually to a small tidy collection of six slim, tabbed manuscript sections at the right. A gracefully curving dark-green bookmark ribbon connects the large volume to the organized sections. In the foreground, one clean contents sheet presents a clear hierarchy of short ruled lines, with a brass reading magnifier resting beside it. Show the same small engraved oak-and-river motif on the large volume and the organized sections to convey that the content is preserved while the organization becomes clearer.
+Style and palette: Fine graphite and sepia pen-and-ink crosshatching, subtle hand-tinted watercolor on ivory paper, muted olive green, warm parchment, brown leather and aged brass. Restrained nineteenth-century natural-history illustration, calm scholarly mood. Soft daylight, with a few out-of-focus old books behind the desk and restrained oak foliage framing one edge. Match the existing Archivist thumbnails' detailed hand-drawn book-and-archive aesthetic.
+Composition: Landscape 16:9, full bleed, strong large silhouettes legible at a small blog-card size. Main objects centered with safe edges for cropping. Emphasize the organized books and the contents sheet; avoid clutter and overly busy backgrounds.
+Constraints: No title lettering, no readable words, no logos, no watermark, no people, no futuristic effects, no glowing AI symbols. Use small pen strokes for manuscript text, never gibberish lettering. Opaque background.
