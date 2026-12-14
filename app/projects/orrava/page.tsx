@@ -13,8 +13,6 @@ export default function OrravaPage() {
       src="/orrava/index.html"
       className="block w-full border-0"
       style={{ height: "100dvh" }}
-    >
-      <a href="/orrava/index.html">Open the live atlas</a>
-    </iframe>
+    />
   );
 }
