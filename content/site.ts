@@ -300,6 +300,7 @@ export const projects: Record<ProjectSlug, Project> = {
       unoptimized: true
     },
     links: [
+      { label: "Watch Orrava live", href: "/projects/orrava" },
       { label: "Open live demo", href: "/projects/clashvergence-demo" },
       { label: "View GitHub repo", href: "https://github.com/mcrombie/Clashvergence", external: true }
     ],
