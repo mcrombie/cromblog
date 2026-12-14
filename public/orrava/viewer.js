@@ -8,12 +8,15 @@ const stamp = new Intl.DateTimeFormat(undefined, {
 let head = null, page = null, currentFrame = null, tab = 'news';
 let following = true, busy = false, online = true, pending = null, pollTimer;
 
-async function readEdition(year = null) {
-  const source = year === null
-    ? 'latest.json?minute=' + Math.floor(Date.now() / 60000)
-    : 'years/' + year + '.json';
-  const response = await fetch(feed + source, {
+const contents = 'https://api.github.com/repos/mcrombie/Clashvergence/contents/latest.json?ref=orrava-live';
+let lastCheck = 0;
+
+async function readEdition(year = null, checkContents = false) {
+  const source = checkContents ? contents :
+    feed + (year === null ? 'latest.json' : 'years/' + year + '.json');
+  const response = await fetch(source, {
     signal: AbortSignal.timeout(15000), credentials: 'omit',
+    headers: checkContents ? { Accept: 'application/vnd.github.raw+json' } : {},
     cache: year === null ? 'no-store' : 'default'
   });
   if (!response.ok) throw Error('Missing edition');
@@ -83,7 +86,20 @@ async function poll() {
   if (document.hidden) return;
   busy = true;
   try {
-    const data = await readEdition();
+    let data = await readEdition();
+    // The raw file CDN can serve the same snapshot for five minutes. Once a
+    // turn is due, check the published branch via the independent Contents
+    // endpoint at most once a minute. Never request an unpublished year.
+    const now = Date.now();
+    if (now >= Math.max(data.next, head?.next || 0) * 1000 + 30000 && now - lastCheck >= 60000) {
+      lastCheck = now;
+      try {
+        const fresh = await readEdition(null, true);
+        if (fresh.year > data.year) data = fresh;
+      } catch {
+        // The public API may be rate limited. The primary feed remains usable.
+      }
+    }
     if (!online) notice();
     online = true;
     if (!head || data.year > head.year) {
