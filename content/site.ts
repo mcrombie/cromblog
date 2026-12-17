@@ -260,6 +260,7 @@ export const projects: Record<ProjectSlug, Project> = {
     stack: ["Game design", "Historical strategy", "Windows desktop", "Prototype"],
     image: gameArt.clio,
     links: [
+      { label: "View Day Zero preview", href: "/clio/index.html" },
       { label: "Download Clio for Windows", href: "/games/clio/clio-sage-37-windows.zip" },
       { label: "Read the announcement", href: "/cromblog/clio" },
       { label: "Watch the original demo", href: "/cromblog/clio/clio-demo.mp4" },

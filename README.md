@@ -163,6 +163,21 @@ and run `npm run doodles:vibe:check` to verify them. See the
 [Doodle Lab guide](art-source/DOODLE-LAB.md) and
 [design implementation notes](art-source/doodle-vibe-redesign/IMPLEMENTATION.md).
 
+## Clio Day Zero preview
+
+`public/clio/` contains the static Vite build of Clio at turn zero, published at
+`https://www.mcrombie.com/clio/index.html`. The existing Clio catalog entry links
+to this preview; the legacy Windows download remains available.
+
+The snapshot comes from `mcrombie/clio` branch `clio-v2`, commit
+`5c564860174ec88b071ffd7c5639ff3c053ef360`. Build that checkout with `npm run build`
+and copy its `dist/` contents into `public/clio/` to update the preview. The three
+files are generated output; make source changes in the Clio repository.
+
+This publication adds no scheduler or turn-advancement endpoint. The saved world
+has three islands, `turn: 0`, `scheduledTurns: 0`, and no last-advancement timestamp.
+Clio's own advancement workflow remains inactive on its development branch.
+
 ## Blog Style
 
 Keep Cromblog posts visually uniform:
