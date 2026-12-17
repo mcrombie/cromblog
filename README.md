@@ -170,13 +170,17 @@ and run `npm run doodles:vibe:check` to verify them. See the
 to this preview; the legacy Windows download remains available.
 
 The snapshot comes from `mcrombie/clio` branch `clio-v2`, commit
-`5c564860174ec88b071ffd7c5639ff3c053ef360`. Build that checkout with `npm run build`
+`b4f6780141bddcfeb8aa4a29e70b18d241f3ea46`. Build that checkout with `npm run build`
 and copy its `dist/` contents into `public/clio/` to update the preview. The three
 files are generated output; make source changes in the Clio repository.
 
 This publication adds no scheduler or turn-advancement endpoint. The saved world
 has three islands, `turn: 0`, `scheduledTurns: 0`, and no last-advancement timestamp.
-Clio's own advancement workflow remains inactive on its development branch.
+Day Zero now records Cromb's creation. The page separates New York calendar days
+from simulation turns, and the Chronicle aggregates each day's turn batches.
+Clio's hourly Chronicle-only workflow remains inactive on its development branch,
+pending the requested merge review. Once Pages is activated and verified, this
+static copy still needs to be connected to that publication to show daily updates.
 
 ## Blog Style
 
