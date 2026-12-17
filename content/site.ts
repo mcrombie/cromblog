@@ -254,15 +254,15 @@ export const projects: Record<ProjectSlug, Project> = {
     category: "games",
     title: "Clio",
     pitch:
-      "Clio is a historical strategy prototype about guiding a small band of people through an unfolding history.",
+      "Clio is a persistent world simulation where three islands, a growing forest, and a daily Chronicle share one continuous history.",
     summary:
-      "A Windows strategy prototype with a guided opening: lead a band of fifty, gather supplies, preview journeys on the map, and discover wildlife. The First Adviser introduces your story and narrates situation reports.",
-    stack: ["Game design", "Historical strategy", "Windows desktop", "Prototype"],
+      "The First God planted the First Forest in a small ocean world. Follow its growth one turn per New York calendar day, with every outcome preserved in the Chronicle. The earlier Windows prototype remains available as a legacy version.",
+    stack: ["TypeScript", "Algorithms", "World simulation", "Browser"],
     image: gameArt.clio,
     links: [
-      { label: "View Day Zero preview", href: "/clio/index.html" },
-      { label: "Download Clio for Windows", href: "/games/clio/clio-sage-37-windows.zip" },
-      { label: "Read the announcement", href: "/cromblog/clio" },
+      { label: "Open the live world", href: "/clio/index.html" },
+      { label: "Download the legacy Windows version", href: "/games/clio/clio-sage-37-windows.zip" },
+      { label: "Read the original announcement", href: "/cromblog/clio" },
       { label: "Watch the original demo", href: "/cromblog/clio/clio-demo.mp4" },
       { label: "View GitHub repo", href: "https://github.com/mcrombie/clio", external: true }
     ]

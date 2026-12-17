@@ -163,24 +163,25 @@ and run `npm run doodles:vibe:check` to verify them. See the
 [Doodle Lab guide](art-source/DOODLE-LAB.md) and
 [design implementation notes](art-source/doodle-vibe-redesign/IMPLEMENTATION.md).
 
-## Clio Day Zero preview
+## Clio live world
 
-`public/clio/` contains the static Vite build of Clio at turn zero, published at
-`https://www.mcrombie.com/clio/index.html`. The existing Clio catalog entry links
-to this preview; the legacy Windows download remains available.
+`https://www.mcrombie.com/clio/index.html` serves Clio's canonical publication.
+`next.config.js` rewrites `/clio/:path*` to `https://mcrombie.github.io/clio/:path*`.
+The entry HTML uses `Cache-Control: no-store`; versioned assets retain their own
+cache policy. `/clio` redirects to the entry HTML so relative asset URLs resolve.
 
-The snapshot comes from `mcrombie/clio` branch `clio-v2`, commit
-`b4f6780141bddcfeb8aa4a29e70b18d241f3ea46`. Build that checkout with `npm run build`
-and copy its `dist/` contents into `public/clio/` to update the preview. The three
-files are generated output; make source changes in the Clio repository.
+The former three-file Day Zero snapshot in `public/clio/` has been removed so it
+cannot shadow the live rewrite. Make world and UI changes in `mcrombie/clio`;
+its main-branch Actions workflow commits canonical history and publishes Pages.
+Daily updates then appear through Cromblog without another Cromblog deployment
+or cross-repository write credentials. The original Windows download and blog
+announcement remain available as legacy material.
 
-This publication adds no scheduler or turn-advancement endpoint. The saved world
-has three islands, `turn: 0`, `scheduledTurns: 0`, and no last-advancement timestamp.
-Day Zero now records Cromb's creation. The page separates New York calendar days
-from simulation turns, and the Chronicle aggregates each day's turn batches.
-Clio's hourly Chronicle-only workflow remains inactive on its development branch,
-pending the requested merge review. Once Pages is activated and verified, this
-static copy still needs to be connected to that publication to show daily updates.
+The approved launch records Turn 1's First Planting on December 17, 2026. Clio
+checks for one automatic turn at 12:07 a.m. America/New_York, with hourly retries
+that do not add a second turn for the same date. December 18 should record Turn 2.
+The public page links to run status and the full Chronicle. This proxy never
+advances the simulation; visiting the site only reads its published state.
 
 ## Blog Style
 
